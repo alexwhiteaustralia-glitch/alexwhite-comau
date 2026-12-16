@@ -72,3 +72,32 @@ I purchased the Venus Bay property 14 years ago with the view to hold my daughte
 * Phoenix Institute – Workshop Facilitation Program
 * Thai Massage Australia – Level 1 Practitioner Training (Yoga Trinity)
 * Wilderness First Aid – Certified
+
+---
+
+## Retreat venue copy (also from Squarespace)
+
+Why not!
+
+Hosting an event at a nature-based retreat center offers a multitude of benefits that go beyond the ordinary venue experience. Picture your gathering surrounded by the majestic beauty of towering trees, the soothing sounds of flowing water, and the fresh scent of the great outdoors. Nature provides a serene and inspiring backdrop that fosters creativity, connection, and a sense of renewal. Whether it's a corporate retreat, team-building workshop, or intimate celebration, the natural environment encourages relaxation, reflection, and meaningful interactions.
+
+Guests have the opportunity to unplug from the distractions of everyday life and immerse themselves in the tranquility of their surroundings, leading to a more focused, productive, and memorable event. With a range of outdoor activities and amenities at their fingertips, attendees can engage in adventure, wellness, and personal growth, making the retreat center the perfect destination for fostering community, inspiration, and transformation.
+
+(Video on the original page, 4:36.)
+
+Retreats provides an immersive space to recollect and rejuvenate away from the schedules, traffic and mundane life.
+
+Venus Bay is unique in that we are on the doorstep of calm water, sand, surf and surrounded by privacy in which your work can be well contained.
+
+Benefits include:
+
+1. Stress Reduction: The natural environment promotes relaxation and reduces stress levels among participants.
+2. Inspiration: Nature's beauty and tranquility provide an inspiring backdrop for retreat activities and discussions.
+3. Connection: Being surrounded by nature fosters a deeper connection with oneself, others, and the environment.
+4. Creativity: Nature stimulates creativity and innovation, leading to more productive and impactful retreat outcomes.
+5. Physical Wellness: Outdoor activities such as hiking and yoga promote physical fitness and well-being.
+6. Mental Health: Time spent in nature improves mental health by reducing anxiety and increasing feelings of happiness.
+7. Mindfulness: Nature encourages mindfulness practices, helping participants stay present and focused during retreat sessions.
+8. Renewal: Retreats in nature offer an opportunity for personal renewal and rejuvenation, leaving participants feeling refreshed and revitalized.
+9. Community Building: Shared experiences in nature strengthen bonds among participants, fostering a sense of community and camaraderie.
+10. Environmental Connection: Holding a retreat in nature promotes environmental awareness and appreciation, inspiring participants to become stewards of the natural world.
