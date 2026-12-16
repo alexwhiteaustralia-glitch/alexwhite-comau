@@ -438,3 +438,14 @@ section[id], h2[id] { scroll-margin-top: 88px; }
 .land-inner { z-index: 1; }
 .land-body p + p { color: var(--on-kelp); }
 .land-credit { margin-top: clamp(48px, 7vw, 96px); text-align: end; font-size: 13px; color: var(--on-kelp); opacity: 0.9; }
+
+/* About: body text starts level with the top of the photo */
+.about { grid-template-rows: auto auto; row-gap: 32px; }
+.about-head { display: contents; }
+.about .section-title { grid-column: 1; grid-row: 1; }
+.about-photo { grid-column: 1; grid-row: 2; }
+.about-body { grid-column: 2; grid-row: 2; align-self: start; }
+@media (max-width: 860px) {
+  .about-photo, .about-body { grid-column: 1; grid-row: auto; }
+}
+@media (min-width: 861px) { .about-body { margin-top: -0.4em; } }
