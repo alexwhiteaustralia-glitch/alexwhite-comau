@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/home-1", "destination": "/", "permanent": true },
+    { "source": "/consulting", "destination": "/#business", "permanent": true },
+    { "source": "/personal-coaching", "destination": "/#personal", "permanent": true },
+    { "source": "/about-alex", "destination": "/#about", "permanent": true },
+    { "source": "/about-alex-old", "destination": "/#about", "permanent": true },
+    { "source": "/contact-booking", "destination": "/#contact", "permanent": true },
+    { "source": "/contact-bookings", "destination": "/#contact", "permanent": true },
+    { "source": "/retreat-centre", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/venus-bay-bnb", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/rates", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/invite", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/nature-connection(.*)", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/bathing(.*)", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/catering-food-dining(.*)", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/body-landscape", "destination": "/#personal", "permanent": true },
+    { "source": "/doing-nothing", "destination": "/#venus-bay", "permanent": true },
+    { "source": "/nlm", "destination": "/#personal", "permanent": true },
+    { "source": "/shop", "destination": "/", "permanent": true }
+  ]
+}
