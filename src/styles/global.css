@@ -425,3 +425,15 @@ section[id], h2[id] { scroll-margin-top: 88px; }
   outline: 1px solid rgb(0 0 0 / 0.1); outline-offset: -1px;
 }
 .about-body { align-self: end; }
+
+/* Venus Bay photo band */
+.land-photo { margin: clamp(40px, 6vw, 72px) calc(-1 * var(--gutter)) 0; }
+.land-photo-frame { position: relative; overflow: hidden; aspect-ratio: 21 / 9; background: #0f231e; }
+.land-photo img {
+  position: absolute; left: 0; top: -8%; width: 100%; height: 116%;
+  object-fit: cover; object-position: center 45%;
+}
+.land-photo figcaption {
+  padding: 10px var(--gutter) 0; font-size: 13px; color: var(--on-kelp-muted); text-align: end;
+}
+@media (max-width: 860px) { .land-photo-frame { aspect-ratio: 4 / 3; } }
