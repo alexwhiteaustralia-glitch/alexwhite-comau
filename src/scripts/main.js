@@ -331,10 +331,10 @@ if (!reduceMotion) {
       });
     });
 
-    // Venus Bay photo drifts a little slower than the page
-    gsap.fromTo('.land-photo img', { yPercent: -6 }, {
+    // Venus Bay background photo drifts a little slower than the page
+    gsap.fromTo('.land-bg img', { yPercent: -6 }, {
       yPercent: 6, ease: 'none',
-      scrollTrigger: { trigger: '.land-photo', start: 'top bottom', end: 'bottom top', scrub: true },
+      scrollTrigger: { trigger: '.land', start: 'top bottom', end: 'bottom top', scrub: true },
     });
 
     // Venus Bay title rises with the scroll

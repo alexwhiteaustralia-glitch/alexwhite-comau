@@ -426,14 +426,15 @@ section[id], h2[id] { scroll-margin-top: 88px; }
 }
 .about-body { align-self: end; }
 
-/* Venus Bay photo band */
-.land-photo { margin: clamp(40px, 6vw, 72px) calc(-1 * var(--gutter)) 0; }
-.land-photo-frame { position: relative; overflow: hidden; aspect-ratio: 21 / 9; background: #0f231e; }
-.land-photo img {
+/* Venus Bay: muted aerial photo behind the contour lines */
+.land-bg { position: absolute; inset: 0; overflow: hidden; }
+.land-bg img {
   position: absolute; left: 0; top: -8%; width: 100%; height: 116%;
-  object-fit: cover; object-position: center 45%;
+  object-fit: cover; object-position: center 55%;
+  filter: saturate(0.55) contrast(0.95);
 }
-.land-photo figcaption {
-  padding: 10px var(--gutter) 0; font-size: 13px; color: var(--on-kelp-muted); text-align: end;
-}
-@media (max-width: 860px) { .land-photo-frame { aspect-ratio: 4 / 3; } }
+.land-bg::after { content: ''; position: absolute; inset: 0; background: rgb(22 48 41 / 0.8); }
+.land .contours { z-index: 0; }
+.land-inner { z-index: 1; }
+.land-body p + p { color: var(--on-kelp); }
+.land-credit { margin-top: clamp(48px, 7vw, 96px); text-align: end; font-size: 13px; color: var(--on-kelp); opacity: 0.9; }
