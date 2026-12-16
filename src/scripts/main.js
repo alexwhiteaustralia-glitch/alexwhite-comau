@@ -230,18 +230,6 @@ if (!reduceMotion) {
       .from('.hero-lede, .hero-actions', { y: 12, opacity: 0, filter: 'blur(4px)', duration: 0.9, stagger: 0.1, ease: 'power3.out' }, '-=0.85')
       .from('.contours[data-contours="hero"]', { opacity: 0, duration: 2, ease: 'power2.out' }, 0);
 
-    // Collage tiles: arrive after the headline, then drift outward as you scroll
-    const tiles = gsap.utils.toArray('[data-tile]');
-    tl.from(tiles, { scale: 0.96, opacity: 0, y: 24, duration: 0.9, stagger: 0.08, ease: 'power3.out' }, 0.5);
-    const drift = { 1: [90, -160, 8], 2: [140, -60, -6], 3: [60, 140, 14], 4: [-40, -140, -4] };
-    tiles.forEach((tile) => {
-      const [x, y, r] = drift[tile.dataset.tile];
-      gsap.to(tile, {
-        x, y, rotation: r, ease: 'none',
-        scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.5 },
-      });
-    });
-
     // Interlude: the mark turns and the brackets open as you pass
     gsap.timeline({ scrollTrigger: { trigger: '.interlude', start: 'top bottom', end: 'bottom top', scrub: 0.6 } })
       .fromTo('.interlude .glyph', { rotation: -90 }, { rotation: 270, ease: 'none' }, 0)
