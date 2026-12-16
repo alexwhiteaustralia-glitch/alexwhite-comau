@@ -27,7 +27,8 @@ Captured 16 December 2026, before alexwhite.com.au moved from Squarespace to Ver
 | /doing-nothing | /#venus-bay |
 | /body-landscape, /nlm | /#personal |
 | /shop | / |
-| /guest | Needs its own page on the new site (private guest guide for BnB guests). Content to be supplied by Alex. |
+| /guest | /guide (temporary redirect) |
+| /guide | New page: links to the Raven's Nest operation manual (Google Doc). Not indexed by search engines. |
 
 All redirects are permanent (308) and live in vercel.json.
 

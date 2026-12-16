@@ -1,0 +1,48 @@
+---
+import '@fontsource/gloock/latin-400.css';
+import '@fontsource-variable/hanken-grotesk/wght.css';
+import '../styles/global.css';
+const manual = 'https://docs.google.com/document/d/1uuvs-v5p8s86FcbUcyRZ-cpRtSGYkn3MeZfU6BR5F7c/edit?usp=sharing';
+---
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raven’s Nest operation manual</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#163029" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163029'/%3E%3Cpath d='M5 20c4-6 8 2 11-3s7-5 11 1' fill='none' stroke='%23DDE4DF' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body class="guide-page">
+    <main class="guide">
+      <a class="wordmark guide-mark" href="/">Alex White</a>
+      <h1 class="guide-title">Operation manual</h1>
+      <p class="guide-lede">Please read the Raven’s Nest operation manual <strong>before</strong> arriving for your retreat.</p>
+      <p class="guide-note">It covers arrival, setting up the property and the exit process.</p>
+      <a class="btn guide-btn" href={manual}>Open the operation manual</a>
+      <p class="guide-help">Questions? Call or text Alex on <a href="tel:+61402042459">0402 042 459</a>.</p>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  .guide-page { background: var(--kelp); color: var(--on-kelp); min-height: 100svh; }
+  .guide {
+    min-height: 100svh; display: grid; align-content: center; gap: 0;
+    padding: 64px var(--gutter); max-width: 760px;
+  }
+  .guide-mark { position: absolute; top: 18px; left: var(--gutter); color: var(--on-kelp); }
+  .guide-title {
+    font-family: var(--font-display); font-size: clamp(48px, 9vw, 104px);
+    line-height: 1; letter-spacing: -0.025em; text-wrap: balance;
+  }
+  .guide-lede { margin-top: 28px; font-size: clamp(19px, 2vw, 23px); line-height: 1.45; max-width: 34ch; }
+  .guide-lede strong { font-weight: 700; }
+  .guide-note { margin-top: 12px; color: var(--on-kelp-muted); max-width: 44ch; }
+  .guide-btn { justify-self: start; margin-top: 36px; }
+  .guide-help { margin-top: 28px; font-size: 15px; color: var(--on-kelp-muted); }
+  .guide-help a { color: var(--on-kelp); text-underline-offset: 4px; }
+  .guide-page :focus-visible { outline-color: var(--lichen); }
+</style>
