@@ -328,3 +328,28 @@ The Yurt is “all weather” and provides an excellent space for all sorts of e
 The House Lounge is also a space that is heated via combustion stove and very comfortable whilst having views of the inlet and surrounding hills. 
 
 The Lower Deck can also be used if you want a sheltered and shaded space to work outside. 
+
+## Nature connection page (also from Squarespace)
+
+Hug a tree!
+
+Immerse yourself in the profound benefits of nature connection at our retreat center. Surrounded by lush greenery and pristine landscapes, our sanctuary offers a haven for those seeking rejuvenation and renewal. Research shows that spending time in nature reduces stress, boosts mood, and enhances overall well-being.
+
+From forest bathing to guided nature walks, our programs are designed to help you reconnect with the natural world and rediscover your inner balance. Whether it's breathing in the fresh mountain air, listening to the soothing sounds of a babbling brook, or simply basking in the warmth of the sun, each moment spent in nature brings a sense of calm and clarity. Join us and experience the transformative power of nature firsthand, as you embark on a journey of self-discovery and personal growth.
+
+(Video on the original page, 4:36.)
+
+It's all theory until you actually step foot on the ground and immerse yourself in these natural surrounding.
+
+Benefits include:
+
+* Improved Mood: Being in nature boosts mood and promotes feelings of happiness and well-being.
+* Stress Reduction: Nature has a calming effect on the mind and body, reducing stress levels.
+* Enhanced Mental Health: Time spent outdoors is linked to lower rates of depression and anxiety.
+* Increased Creativity: Exposure to natural environments enhances creativity and problem-solving skills.
+* Better Physical Health: Outdoor activities encourage physical movement, leading to improved fitness levels.
+* Enhanced Immunity: Spending time in nature can boost the immune system, leading to better overall health.
+* Improved Concentration: Nature helps to restore attention and focus, particularly in children and adults.
+* Connection to the Earth: Being in nature fosters a sense of connection to the natural world and promotes environmental awareness.
+* Restored Energy: Spending time outdoors rejuvenates the body and mind, leaving you feeling refreshed and revitalized.
+* Sense of Wonder: Nature inspires awe and wonder, encouraging a deeper appreciation for the beauty of the world around us.
