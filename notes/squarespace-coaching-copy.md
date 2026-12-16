@@ -47,3 +47,28 @@ For people who want to go deeper over time. We work at whatever pace makes sense
 
 **For fathers navigating separation**
 A particular focus of mine. The practical stuff — co-parenting, rebuilding routine, figuring out what you want the next chapter to look like — alongside the personal. Less advice, more thinking it through together.
+
+---
+
+## Approach, Venus Bay and qualifications (also from Squarespace)
+
+"By opening up your senses in nature, the world makes more sense…"
+
+My approach is to provide you with a space of permission. I have been travelling the world to gain experiences, training and wisdom from master teachers to provide leading transformational methods and modern perspectives.
+
+In order to feel what's going on, we need to be active and move through it and be supported by nature.
+
+I purchased the Venus Bay property 14 years ago with the view to hold my daughter's childhood and keep her (and us) connected to "the wild".
+
+### Qualifications
+
+* Bachelor of Multimedia – Design & Business (Monash University)
+* Diploma of Education (Monash University)
+* The Coaching Institute – Master Coaching Program
+* Certified Teacher - Intimacy & Polarity Training Level 1 & 2 – Michaela Boehm
+* Certified Teacher - Embodiment "Non Linear Movement Method" Training Level 1 – Michaela Boehm
+* Meta Dynamics (Neuro Linguistic Programming - NLP) – Levels I and II
+* Mankind Australia – Staff Training & Facilitation Training – Levels 1 & 2
+* Phoenix Institute – Workshop Facilitation Program
+* Thai Massage Australia – Level 1 Practitioner Training (Yoga Trinity)
+* Wilderness First Aid – Certified
