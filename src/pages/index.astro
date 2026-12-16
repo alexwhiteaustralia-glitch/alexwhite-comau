@@ -57,10 +57,6 @@ const maps = [
         <canvas class="contours" data-contours="hero" aria-hidden="true"></canvas>
         <div class="hero-tiles" aria-hidden="true">
           <div class="tile tile-sun" data-tile="3"><svg class="glyph" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">{[0,45,90,135,180,225,270,315].map((r) => (<path transform={`rotate(${r} 50 50)`} d="M50 50 C 44 36, 45 18, 50 6 C 55 18, 56 36, 50 50 Z" />))}<circle cx="50" cy="50" r="7" /></g></svg></div>
-          <div class="tile tile-place" data-tile="4">
-            <svg viewBox="0 0 24 12"><path d="M1 8c3-5 5-5 7 0s4 5 7 0 5-5 8 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            <span>Venus Bay, South Gippsland</span>
-          </div>
         </div>
         <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pause background animation">
           <svg class="ic ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12" /></svg>
